@@ -1,0 +1,6 @@
+pandas
+pandas webreader
+seaborn
+matplotlib
+statsmodels
+numpy 
